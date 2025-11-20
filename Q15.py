@@ -1,0 +1,6 @@
+a = int(input())
+b = int(input())
+c = int(input())
+max_of_three = lambda a, b, c: a if (a >= b and a >= c) else (b if b >= c else c)
+result = max_of_three(a, b, c)
+print(result)
